@@ -2,4 +2,5 @@ Welcome to the SILE wiki! This site provides information for SILE developers; us
 
 Things here:
 
+* [[FAQ|faq]] - check here for installation problems!
 * [[Easy jobs|easy-jobs]]
