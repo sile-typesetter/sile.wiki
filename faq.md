@@ -44,7 +44,11 @@ The Cassowary rock is hosted on the "moonrocks" luarocks server, which is the de
 
 * I get an error like `lua: /usr/local/share/lua/5.1/std/string.lua:407: attempt to call global 'totable' (a nil value)` when running SILE
 
-The `stdlib` library has undergone various API changes underneath SILE's feet, and we are still running to catch up with where it might be going at present. Please make sure you have the latest released version of `stdlib`, 
+The `stdlib` library has undergone various API changes underneath SILE's feet, and we are still running to catch up with where it might be going at present. Please make sure you have `stdlib` version 41 or above for the released version of SILE; if you are running SILE from git, you need any version other than 40.
+
+Yes, I know that 41 is not released at time of writing. You will need to install the latest from git, like so: `luarocks install https://raw.githubusercontent.com/lua-stdlib/lua-stdlib/release/stdlib-git-1.rockspec`
+
+We are moving away from stdlib.
 
 ## Comments about ugly output
 
