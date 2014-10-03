@@ -2,7 +2,11 @@
 
 ## Questions about SILE
 
-* What does this give me that I don't have with TeX?
+* So, is this, like, the new TeX? A rewrite of TeX? Better than TeX?
+
+No. Forget TeX. I only mention TeX because that's the easiest way to explain to people what a typesetting engine is. SILE is a typesetting engine. It uses some of TeX's algorithms because they're the best way we know of to get computers to typeset. But it's not TeX.
+
+* But if I have TeX, why would I want this?
 
 The first thing that should be said is that if TeX works for you, use TeX. I don't see the need to take over the world. TeX has a lot of benefits including decades of work, community building and the CTAN code repository. TeX is great. I use TeX.
 
