@@ -1,0 +1,21 @@
+If you want to get started writing SILE packages, here are some we need, in increasing order of difficulty:
+
+## Date
+
+Format today's date in a variety of user-friendly (language-aware) ways.
+
+## Cross-references
+
+Understand how infonodes work; read chapter 10 of the documentation and `packages/tableofcontents.lua`. Save an infonode when you see a `\label` command and refer back to it (in the same way that table of contents does) when you see a `\ref` command. Bonus points for using the PDF library to add hyperlinks.
+
+## BibSILE
+
+Parse BibTeX files using an EPNF grammar. Create bibliography style files which manipulate the tables you parsed. Respond to `\cite` and `\bibliography` commands using the style files.
+
+## Math support
+
+(Not, by any means, an easy job.)
+
+* Port MathJax to Lua.
+* ???
+* Profit!
