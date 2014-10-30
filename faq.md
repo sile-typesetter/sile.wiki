@@ -38,27 +38,7 @@ There aren't classes for HTML/EPUB at the moment, and partly that's because I do
 
 I wanted an interpreted language to allow for modifying the internals on the fly. Initial drafts were done in Javascript (and this can still be found in the repository history!) but Lua allowed for easier interface with external shaping and output libraries, and of course the fact that there is already a community of people messing about with typesetting in Lua is quite helpful.
 
-## Questions about Installing SILE
-
-* I get the error `Error: No results matching query were found.` when installing Cassowary
-
-The Cassowary rock is hosted on the "moonrocks" luarocks server, which is the default repository for versions of luarocks >= 2.2.0. If you're not running luarocks 2.2.0, then please upgrade. You should then be able to install cassowary. If that's not possible for you, then do this:
-
-    luarocks install https://rocks.moonscript.org/manifests/simoncozens/cassowary-1.0-1.rockspec
-
-* I get an error like `lua: /usr/local/share/lua/5.1/std/string.lua:407: attempt to call global 'totable' (a nil value)` when running SILE
-
-The `stdlib` library has undergone various API changes underneath SILE's feet, and we are still running to catch up with where it might be going at present. Please make sure you have `stdlib` version 41 or above for the released version of SILE; if you are running SILE from git, you need any version other than 40.
-
-Yes, I know that 41 is not released at time of writing. You will need to install the latest from git, like so: `luarocks install https://raw.githubusercontent.com/lua-stdlib/lua-stdlib/release/stdlib-git-1.rockspec`
-
-We are moving away from stdlib.
-
 ## Comments about ugly output
-
-* Urgh! The output looks terrible on Linux!
-
-Yes, it does. This is because of a problem with the Pango Shaper. Please see issue #8. I'm working on it, and it will be resolved when SILE moves from Pango/Cairo to Harfbuzz/libtexpdf.
 
 * Urgh! The space between lines is inconsistent!
 
