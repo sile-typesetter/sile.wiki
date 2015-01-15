@@ -12,6 +12,10 @@ Understand how infonodes work; read chapter 10 of the documentation and `package
 
 Parse BibTeX files using an EPNF grammar. Create bibliography style files which manipulate the tables you parsed. Respond to `\cite` and `\bibliography` commands using the style files.
 
+## TikZ
+
+[TikZ](http://sourceforge.net/projects/pgf/) is written in Lua. Add an interface to it.
+
 ## Math support
 
 (Not, by any means, an easy job.)
