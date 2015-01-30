@@ -4,6 +4,10 @@ If you want to get started writing SILE packages, here are some we need, in incr
 
 Format today's date in a variety of user-friendly (language-aware) ways.
 
+## Messing with margins
+
+Packages for quotes, poetry, etc.
+
 ## Cross-references
 
 Understand how infonodes work; read chapter 10 of the documentation and `packages/tableofcontents.lua`. Save an infonode when you see a `\label` command and refer back to it (in the same way that table of contents does) when you see a `\ref` command. Bonus points for using the PDF library to add hyperlinks.
