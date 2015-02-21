@@ -4,4 +4,4 @@ Things here:
 
 * [[FAQ|faq]] - check here for installation problems!
 * [[Easy jobs|easy-jobs]]
-* [[Implementation Details]]
+* [[Implementation Notes]]
