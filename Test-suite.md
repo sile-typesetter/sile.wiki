@@ -2,16 +2,22 @@ Automated tests (continuous integration) are run on [Travis](https://travis-ci.c
 
 To run the tests locally, you can run:
 
-```
-% make test
+```sh
+$ make test
 ```
 
 The test suite is somewhat clever in how caches its results and dependencies, meaning that it only re-runs tests which have been affected by source changes. The test suite also downloads any fonts that it needs, storing them in the `.fonts` directory.
 
 It can also produce preview PDFs of the test files for visual inspection; to rebuild these, use
 
-```
-% make test_previews
+```sh
+$ make test_previews
 ```
 
-To manually fix up a test expectation (declaring, after you've inspected the PDF) that the output is acceptable, use
+To manually fix up a test expectation (declaring, after you've inspected the PDF) that the output is acceptable, regenerate it and commit the result in a dedicated commit:
+
+```sh
+$ make tests/test_name.expected
+$ git add tests/test_name.expected
+$ git commit -m "test(<component>): Update expected output of test_name"
+```
