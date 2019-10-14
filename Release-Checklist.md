@@ -56,7 +56,7 @@
 
 1. **Update website.** :newspaper:
 
-    ?
+    * [ ] Copy PDF manual to [website repository](https://github.com/sile-typesetter?type=source), symlink to latest, commit, push.
 
 1. **Update distros we can.** :hammer:
 
@@ -66,5 +66,9 @@
 1. **Let the world know.** :loudspeaker:
 
     * [ ] Ping other distro managers ([repology](https://repology.org/project/sile/versions))
+
+1. **Pave the way for the next release.** :checkered_flag:
+
+    * Review [milestones](https://github.com/sile-typesetter/sile/milestones?direction=asc&sort=title&state=open), move any postponed issues to next release, close current release, rename next `*.x` milestone to next version number, add new `*.x` milestone for non-planned issues.
 
 1. **Eat cake.** :cake:
