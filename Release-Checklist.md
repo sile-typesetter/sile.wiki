@@ -42,6 +42,14 @@
 
     The release version number will be guessed automatically based on commit messages since the last release. To override this if the preview doesn't look good add `RELTYPE=patch`, `RELTYPE=minor`, or `RELTYPE=major` for other version bump types.
 
-1. **
+1. **Make source distribution(s).** :rooster:
+
+    ```sh
+    make dist
+    ```
+
+1. **Upload artifacts.** :arrow_up:
+
+    *Note we _should_ set this step up to happen form CI on pushing tags...*
 
 1. **Eat cake.** :cake:
