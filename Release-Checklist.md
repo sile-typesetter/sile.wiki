@@ -2,7 +2,7 @@
 
     If the current `master` branch is not passing any of the required remote CI tests or fails locally you should not be even starting the release steps.
 
-    At this stage you may use the `make prerelease` target at will to make sure everything runs as expected.
+    At this stage you are encouraged to use the `make prerelease` target at will to make sure _everything_ runs as expected.
 
 1. **Start clean.** :new:
 
@@ -14,7 +14,7 @@
     git clean -dfx
     ```
 
-    As you go along try *not* to do any extra steps not documented here as any mucking around will almost inevitably leave things in an un-reproducable state.
+    As you go along try *not* to do any extra steps not documented here as any mucking around will almost inevitably leave artifacts and other things in an state that is not reproducible.
 
 1. **Fetch the tooling used for cutting releases.** :wrench:
 
@@ -30,5 +30,16 @@
     ./bootstrap.sh
     ./configure
     ```
+
+1. **Cut the release.** :tag:
+
+    This will bump the release version, update the ChangeLog, and tag the corresponding commit.
+
+    ```sh
+    make release-preview
+    make release
+    ```
+
+    The release version number will be guessed automatically based on commit messages since the last release. To override this if the preview doesn't look good add `RELTYPE=patch`, `RELTYPE=minor`, or `RELTYPE=major` for other version bump types.
 
 1. **Eat cake.** :cake:
