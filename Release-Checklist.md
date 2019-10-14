@@ -52,4 +52,19 @@
 
     *Note we _should_ set this step up to happen form CI on pushing tags...*
 
+    ?
+
+1. **Update website.** :newspaper:
+
+    ?
+
+1. **Update distros we can.** :hammer:
+
+    * [ ] Submit Arch Linux out-of-date flag on [sile package](https://aur.archlinux.org/packages/sile)
+    * [ ] Submit Homebrew update
+
+1. **Let the world know.** :loudspeaker:
+
+    * [ ] Ping other distro managers ([repology](https://repology.org/project/sile/versions))
+
 1. **Eat cake.** :cake:
