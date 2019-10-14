@@ -31,7 +31,7 @@
     ./configure
     ```
 
-1. **Cut the release.** :tag:
+1. **Cut the release.** :label:
 
     This will bump the release version, update the ChangeLog, and tag the corresponding commit.
 
@@ -41,5 +41,7 @@
     ```
 
     The release version number will be guessed automatically based on commit messages since the last release. To override this if the preview doesn't look good add `RELTYPE=patch`, `RELTYPE=minor`, or `RELTYPE=major` for other version bump types.
+
+1. **
 
 1. **Eat cake.** :cake:
