@@ -8,3 +8,4 @@ Contents:
 * [[Equivalent packages]] - packages from LaTeX/conTeXt worth porting
 * [[Release Checklist]]
 * [[STD to Penlight Migration]]
+* How to use the [[Test Suite]]
