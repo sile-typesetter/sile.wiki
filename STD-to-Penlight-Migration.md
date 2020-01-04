@@ -2,13 +2,15 @@ Up until v0.9.5.1, SILE used the `std` lua package for inheritance, object model
 
 ## Utility functions
 
-* For deep cloning structures, instead of `std.tree.clone`, use `pl.tablex.deepcopy`.
-* For shallow cloning structures, instead of `std.table.clone`, use `pl.tablex.copy`.
+* For deep cloning structures, instead of `std.tree.clone`, use `pl.tablex.deepcopy`.¹
+* For shallow cloning structures, instead of `std.table.clone`, use `pl.tablex.copy`.¹
 * To add a table to a table, instead of our hacked `table.append`, use `pl.tablex.insertvalues`.
 * To count the number of items in a table (as opposed to the highest index in the table), instead of our `table.nitems`, use the penlight builtin `pl.tablex.size`.
 * To find the numerically highest key in a table, use `math.max(table.unpack(pl.tablex.keys(items)))`
 * To reverse a table in place, our old `table.flip` has been replaced by `SU.flip_in_place`.
 * To turn a table into a string (for hashability or debugging), instead of `std.string.pickle(t)`, use `pl.pretty.write(t, '')`.
+
+¹ <sub>Note: Don't copy the table structures of anything created with Penlight classes, the result is a mess. Use new instances instead. For SILE specific APIs you can copy an object my passing it as an initialization parameter to it's class (.e.g. `newlen = SILE.length(oldlen)`).</sub>
 
 ## Object model
 
@@ -44,15 +46,16 @@ local objectRepresentingClass = pl.class({
 
 * To instantiate a length, you can say:
 
-```lua
-l = SILE.length({ length = 1, stretch = 2, shrink = 3 })
--- or
-l = SILE.length(1) -- stretch = 0, shrink = 0
--- or
-l = SILE.length("1 plus 2 minus 3")
-```
+    ```lua
+    -- any of:
+    l = SILE.length({ length = 1, stretch = 2, shrink = 3 })
+    l = SILE.length(1, 2, 3)
+    l = SILE.length("1 plus 2 minus 3")
+    ```
 
-`new`, `make` and `parse` (which essentially did the same thing) will soon be deprecated.
+    All parameters are optional and will default to zero if not specified.
+
+    `SILE.length.new()`, `.make()`, and `.parse()` (which essentially did the same thing) will soon be deprecated.
 
 * Names of types in settings (`SILE.settings.declare({ type = "xxx", ...})`) are now all lower-case.
 * `pageTarget` has been renamed `getTargetLength`
