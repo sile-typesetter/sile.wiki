@@ -50,22 +50,35 @@
 
 1. **Upload artifacts.** :arrow_up:
 
-    *Note we _should_ set this step up to happen form CI on pushing tags...*
+    ```sh
+    git push --tags
+    ```
 
-    ?
+    Manually open a release matching the tag, and attach:
+
+        * The bz2 file from the previous step, and
+        * The manual also as built in the previous step.
+
+    *Note we _should_ set this step up to happen form CI on pushing tags...*, see #759.
 
 1. **Update website.** :newspaper:
 
     * [ ] Copy PDF manual to [website repository](https://github.com/sile-typesetter?type=source), symlink to latest, commit, push.
+    * [ ] Copy changelog and massage the significant bits into a blog post about the release.
 
-1. **Update distros we can.** :hammer:
+1. **Update any distros we can.** :hammer:
 
-    * [ ] Submit Arch Linux out-of-date flag on [sile package](https://aur.archlinux.org/packages/sile)
-    * [ ] Submit Homebrew update
+    ```sh
+    make postrelease
+    ````
+
+    * [ ] Submit Arch Linux out-of-date flag on [sile package](https://aur.archlinux.org/packages/sile) (@alerque can update).
+    * [ ] Submit update to [Homebrew formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb)
+    * [ ] Ping other distro managers ([repology](https://repology.org/project/sile/versions))
 
 1. **Let the world know.** :loudspeaker:
 
-    * [ ] Ping other distro managers ([repology](https://repology.org/project/sile/versions))
+    Twitter, etc.
 
 1. **Pave the way for the next release.** :checkered_flag:
 
