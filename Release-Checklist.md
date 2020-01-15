@@ -87,3 +87,31 @@
     * Review [milestones](https://github.com/sile-typesetter/sile/milestones?direction=asc&sort=title&state=open), move any postponed issues to next release, close current release, rename next `*.x` milestone to next version number, add new `*.x` milestone for non-planned issues.
 
 1. **Eat cake.** :cake:
+
+
+----
+
+See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Release-Checklist/_edit) for howto, this is just a checklist version:
+
+- [ ] Pass all tests
+- [ ] Spring clean
+- [ ] Refetch tooling
+- [ ] Configure
+- [ ] Cut release
+- [ ] Make source
+- Upload artifacts
+    - [ ] Push tag to master
+    - [ ] Open Github release on tag
+    - [ ] Attach tar.bz2
+    - [ ] Attach manual (renamed with version number)
+- Update website
+    - [ ] Write summary version of changelog as blog post
+    - [ ] Copy and post manual, update latest and menu links
+    - [ ] Tweak sumary and edit into Github release notes
+- Update distro packages
+    - [ ] Arch Linux
+    - [ ] Void Linux
+    - [ ] NixOS
+    - [ ] Homebrew
+- [ ] Shuffle milestones
+- [ ] Eat cake
