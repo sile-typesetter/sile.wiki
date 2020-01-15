@@ -73,8 +73,10 @@
     ````
 
     * [ ] Submit Arch Linux out-of-date flag on [sile package](https://aur.archlinux.org/packages/sile) (@alerque can update).
-    * [ ] Submit update to [Homebrew formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb)
-    * [ ] Ping other distro managers ([repology](https://repology.org/project/sile/versions))
+    * [ ] Submit update to [Void Linux package](https://github.com/void-linux/void-packages/tree/master/srcpkgs/sile).
+    * [ ] Submit update to [Homebrew formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb).
+    * [ ] Submit update to [NixOS package](https://github.com/NixOS/nixpkgs/blob/69d58ee24506e2b3b5aff347ae3b0791110340ec/pkgs/tools/typesetting/sile/default.nix).
+    * [ ] Ping other distro managers ([repology](https://repology.org/project/sile/versions)).
 
 1. **Let the world know.** :loudspeaker:
 
