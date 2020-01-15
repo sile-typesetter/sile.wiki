@@ -113,5 +113,6 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] Void Linux
     - [ ] NixOS
     - [ ] Homebrew
+    - [ ] Docker
 - [ ] Shuffle milestones
 - [ ] Eat cake
