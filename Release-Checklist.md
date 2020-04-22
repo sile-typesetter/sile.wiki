@@ -56,21 +56,17 @@
 
     Manually open a release matching the tag, and attach:
 
-        * The bz2 file from the previous step, and
-        * The manual also as built in the previous step.
+        * The `sile-$(VERSION).tar.bz2` file from the previous step, and
+        * The `sile-$(VERSION).pdf` manual also as built in the previous step.
 
     *Note we _should_ set this step up to happen form CI on pushing tags...*, see #759.
 
 1. **Update website.** :newspaper:
 
-    * [ ] Copy PDF manual to [website repository](https://github.com/sile-typesetter?type=source), symlink to latest, commit, push.
+    * [ ] Copy PDF manual to [website repository](https://github.com/sile-typesetter/sile-typesetter.github.io), symlink to latest, update link in menu, commit, push.
     * [ ] Copy changelog and massage the significant bits into a blog post about the release.
 
 1. **Update any distros we can.** :hammer:
-
-    ```sh
-    make postrelease
-    ````
 
     * [ ] Submit Arch Linux out-of-date flag on [sile package](https://aur.archlinux.org/packages/sile) (@alerque can update).
     * [ ] Submit update to [Void Linux package](https://github.com/void-linux/void-packages/tree/master/srcpkgs/sile).
@@ -88,14 +84,13 @@
 
 1. **Eat cake.** :cake:
 
-
 ----
 
-See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Release-Checklist/_edit) for howto, this is just a checklist version:
+See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Release-Checklist) for howto, this is just a checklist version:
 
 - [ ] Pass all tests
 - [ ] Spring clean
-- [ ] Refetch tooling
+- [ ] Re-fetch tooling
 - [ ] Configure
 - [ ] Cut release
 - [ ] Make source
@@ -107,13 +102,14 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - Update website
     - [ ] Write summary version of changelog as blog post
     - [ ] Copy and post manual, update latest and menu links
-    - [ ] Tweak sumary and edit into Github release notes
+    - [ ] Tweak summary and edit into Github release notes
 - Update distro packages
     - [ ] Arch Linux
-    - [ ] Void Linux
-    - [ ] NixOS
-    - [ ] Homebrew
-    - [ ] BSD Ports
+    - [ ] Void Linux: [Pull Request](https://github.com/void-linux/void-packages/pull/18306)
+    - [ ] NixOS: [Pull Request]()
+    - [ ] Homebrew: [Pull Request](https://github.com/Homebrew/homebrew-core/pull/53500)
+    - [ ] BSD Ports: [mailing list thread](https://marc.info/?t=157907840200001)
+    - [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
     - [ ] Docker
 - [ ] Shuffle milestones
 - [ ] Eat cake
