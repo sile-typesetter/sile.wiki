@@ -59,8 +59,8 @@
 
     Manually open a release matching the tag, and attach:
 
-        * The `sile-$(VERSION).tar.bz2` file from the previous step, and
-        * The `sile-$(VERSION).pdf` manual also as built in the previous step.
+    * The `sile-$(VERSION).tar.bz2` file from the previous step, and
+    * the `sile-$(VERSION).pdf` manual also as built in the previous step.
 
     *Note we _should_ set this step up to happen form CI on pushing tags...*, see #759.
 
