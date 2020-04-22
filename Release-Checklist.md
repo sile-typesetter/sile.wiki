@@ -50,8 +50,11 @@
 
 1. **Upload artifacts.** :arrow_up:
 
+    Temporarily disable "include administrators" in master branch [protection](https://github.com/sile-typesetter/sile/settings/branch_protection_rules/15545464)
+
     ```sh
-    git push --tags
+    # Pushes both branch and tags at once
+    git push upstream --tags :
     ```
 
     Manually open a release matching the tag, and attach:
