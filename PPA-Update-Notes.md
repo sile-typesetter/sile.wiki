@@ -5,6 +5,15 @@ usermod -a -G lxd caleb
 systemctl enable --now lxd
 lxd init
 
+# Setup bash shell env for builds & pushes
+cat <<- EOF >> ~.bashrc
+export DEBFULLNAME="Caleb Maclennan"
+export DEBEMAIL="caleb@alerque.com"
+export QUILT_PATCHES=debian/patches
+eval $(gpg-agent)
+eval $(ssh-agent)
+EOF
+
 # map a host user to the home directory so we have GPG keys and a stable build dir
 printf "lxd:$(id -u):$(id -u)\nroot:$(id -u):$(id -u)\n" | sudo tee /etc/subuid /etc/subgid
 lxc launch images:ubuntu/focal sile-focal -c security.priviledged=true
