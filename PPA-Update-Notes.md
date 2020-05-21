@@ -1,15 +1,15 @@
 ```bash
 # setup vm
-pacman -S lxc
-lxc-start
-lxc launch images:ubuntu/bionic sile-bionic
+pacman -S lxd
+lxd init
+lxc launch images:ubuntu/focal sile-focal
 
 # import ssh & gpg keys
-lxc file push ~/.ssh/id_rsa sile-bionic/root/.ssh/
-gpg --export-secret-keys caleb@alerque.com | lxc-attach -n sile-bionic -- gpg --import
+lxc file push ~/.ssh/id_rsa sile-focal/root/.ssh/
+gpg --export-secret-keys caleb@alerque.com | lxc-attach -n sile-focal -- gpg --import
 
 # enter vm
-lxc exec sile-bionic bash
+lxc exec sile-focal bash
 
 # get & extract source of the thing you'll build
 wget https://github.com/sile-typesetter/sile/releases/download/v0.10.4/sile-0.10.4.tar.bz2
