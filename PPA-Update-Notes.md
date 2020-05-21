@@ -1,15 +1,21 @@
 ```bash
 # setup vm
 pacman -S lxd
+usermod -a -G lxd caleb
+systemctl enable --now lxd
 lxd init
-lxc launch images:ubuntu/focal sile-focal
 
-# import ssh & gpg keys
-lxc file push ~/.ssh/id_rsa sile-focal/root/.ssh/
-gpg --export-secret-keys caleb@alerque.com | lxc-attach -n sile-focal -- gpg --import
+# map a host user to the home directory so we have GPG keys and a stable build dir
+printf "lxd:$(id -u):$(id -u)\nroot:$(id -u):$(id -u)\n" | sudo tee /etc/subuid /etc/subgid
+lxc launch images:ubuntu/focal sile-focal -c security.priviledged=true
+lxc config device add sile-focal home disk source=$HOME path=/home/ubuntu
+printf "uid $(id -u) 1000\ngid $(id -g) 1000" | lxc config set sile-focal raw.idmap -
+
+# install build tools
+lxc exec sile-focal -- apt-get install -y gpg bzr devscripts
 
 # enter vm
-lxc exec sile-focal bash
+lxc exec sile-focal -- su ubuntu -l
 
 # get & extract source of the thing you'll build
 wget https://github.com/sile-typesetter/sile/releases/download/v0.10.4/sile-0.10.4.tar.bz2
