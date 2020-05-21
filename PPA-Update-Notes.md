@@ -12,7 +12,7 @@ lxc config device add sile-focal home disk source=$HOME path=/home/ubuntu
 printf "uid $(id -u) 1000\ngid $(id -g) 1000" | lxc config set sile-focal raw.idmap -
 
 # install build tools
-lxc exec sile-focal -- apt-get install -y gpg bzr devscripts equivs
+lxc exec sile-focal -- apt-get install -y gpg bzr devscripts equivs software-properties-common
 
 # enter vm
 lxc exec sile-focal -- su ubuntu -l
