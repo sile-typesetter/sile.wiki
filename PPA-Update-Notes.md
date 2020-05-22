@@ -6,17 +6,17 @@ systemctl enable --now lxd
 lxd init
 
 # Setup bash shell env for builds & pushes
-cat <<- EOF >> ~.bashrc
+cat <<- EOF >> ~/.bashrc
 export DEBFULLNAME="Caleb Maclennan"
 export DEBEMAIL="caleb@alerque.com"
 export QUILT_PATCHES=debian/patches
-eval $(gpg-agent)
-eval $(ssh-agent)
+eval \$(gpg-agent)
+eval \$(ssh-agent)
 EOF
 
 # map a host user to the home directory so we have GPG keys and a stable build dir
 printf "lxd:$(id -u):$(id -u)\nroot:$(id -u):$(id -u)\n" | sudo tee /etc/subuid /etc/subgid
-lxc launch images:ubuntu/focal sile-focal -c security.priviledged=true
+lxc launch images:ubuntu/focal sile-focal -c security.privileged=true
 lxc config device add sile-focal home disk source=$HOME path=/home/ubuntu
 printf "uid $(id -u) 1000\ngid $(id -g) 1000" | lxc config set sile-focal raw.idmap -
 
