@@ -20,7 +20,10 @@ lxc config device add sile-focal home disk source=$HOME path=/home/ubuntu
 printf "uid $(id -u) 1000\ngid $(id -g) 1000" | lxc config set sile-focal raw.idmap -
 
 # install build tools
-lxc exec sile-focal -- apt-get install -y gpg bzr devscripts equivs software-properties-common
+lxc exec sile-focal -- apt-get install -y gpg wget bzr devscripts equivs software-properties-common
+
+# add own PPA for deps
+lxc exec sile-focal -- add-apt-repository ppa:sile-typesetter/sile
 
 # enter vm
 lxc exec sile-focal -- su ubuntu -l
@@ -35,11 +38,11 @@ mv sile-0.10.4.tar.bz2 sile_0.10.4.orig.tar.bz2
 tar xfvj sile_0.10.4.orig.tar.bz2
 cd sile-0.10.4
 
-# install all build deps
-sudo mk-build-deps -i
-
 # clone bzr repo of debian build
 bzr branch --use-existing-dir lp:sile .
+
+# install all build deps
+sudo mk-build-deps -i
 
 # update debian changelog with new entry
 dch -i
