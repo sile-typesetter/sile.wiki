@@ -28,6 +28,9 @@ lxc exec sile-focal -- add-apt-repository ppa:sile-typesetter/sile
 # enter vm
 lxc exec sile-focal -- su ubuntu -l
 
+# login to launchpad
+bzr launchpad-login alerque
+
 # get & extract source of the thing you'll build
 wget https://github.com/sile-typesetter/sile/releases/download/v0.10.4/sile-0.10.4.tar.bz2
 
