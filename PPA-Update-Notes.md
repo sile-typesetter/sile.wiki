@@ -49,11 +49,14 @@ sudo mk-build-deps -i
 
 # update debian changelog with new entry
 dch -i
-bzr commit -m "Update to v0.10.4"
-bzr push
 
 # rebuild source package
 debuild -S -sA
+
+# save packaging changes
+bzr diff
+bzr commit -m "Update to v0.10.4"
+bzr push
 
 # updload artifacts
 cd ..
