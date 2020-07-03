@@ -25,6 +25,9 @@ lxc exec sile-focal -- apt-get install -y gpg wget bzr devscripts equivs softwar
 # add own PPA for deps
 lxc exec sile-focal -- add-apt-repository ppa:sile-typesetter/sile
 
+# make it easier for GPG to get passphrase from nested container + shell
+echo "pinentry-mode loopback" >> ~/.gnupg/gpg.conf
+
 # enter vm
 lxc exec sile-focal -- su ubuntu -l
 
@@ -47,6 +50,9 @@ bzr branch --use-existing-dir lp:sile .
 # install all build deps
 sudo mk-build-deps -i
 
+# Make sure bzr knows who we are
+bzr whoami "Caleb Maclennan <caleb@alerque.com>"
+
 # update debian changelog with new entry
 dch -i
 
@@ -56,7 +62,7 @@ debuild -S -sA
 # save packaging changes
 bzr diff
 bzr commit -m "Update to v0.10.4"
-bzr push
+bzr push :parent
 
 # updload artifacts
 cd ..
