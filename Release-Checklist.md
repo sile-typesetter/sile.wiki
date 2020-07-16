@@ -6,19 +6,17 @@
 
 1. **Start clean.** :new:
 
-    Several parts of this process don't work reliably in git repositories that have had developers mucking about in them leaving artifacts and previously built stuff around. These steps are drastic but recommended. Don't run them if you have uncommitted work in your repository!
+    These steps are drastic but recommended. Don't run them if you have uncommitted work in your repository!
 
     ```sh
     git checkout master
+    git fetch --all
     git reset --hard upstream/master
-    git clean -dfx
     ```
-
-    As you go along try *not* to do any extra steps not documented here as any mucking around will almost inevitably leave artifacts and other things in an state that is not reproducible.
 
 1. **Fetch the tooling used for cutting releases.** :wrench:
 
-    Don't tell me you have this stuff already because you just nuked it in the previous step (you did start clean, didn't you). You need this Javascript baggage to generate the ChangeLog and other stuff that will happen automatically while making the release. No you may not fake it by hand.
+    You need this Javascript baggage to generate the ChangeLog and other stuff that will happen automatically while making the release. No you may not fake it by hand.
 
     ```sh
     npm install
@@ -42,13 +40,7 @@
 
     The release version number will be guessed automatically based on commit messages since the last release. To override this if the preview doesn't look good add `RELTYPE=patch`, `RELTYPE=minor`, or `RELTYPE=major` for other version bump types.
 
-1. **Make source distribution(s).** :rooster:
-
-    ```sh
-    make dist
-    ```
-
-1. **Upload artifacts.** :arrow_up:
+1. **Push tag.** :arrow_up:
 
     Temporarily disable "include administrators" in master branch [protection](https://github.com/sile-typesetter/sile/settings/branch_protection_rules/15545464)
 
@@ -56,13 +48,6 @@
     # Pushes both branch and tags at once
     git push upstream --tags :
     ```
-
-    Manually open a release matching the tag, and attach:
-
-    * The `sile-$(VERSION).tar.bz2` file from the previous step, and
-    * the `sile-$(VERSION).pdf` manual also as built in the previous step.
-
-    *Note we _should_ set this step up to happen form CI on pushing tags...*, see #759.
 
 1. **Update website.** :newspaper:
 
@@ -97,11 +82,7 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - [ ] Configure
 - [ ] Cut release
 - [ ] Make source
-- Upload artifacts
-    - [ ] Push tag to master
-    - [ ] Open Github release on tag
-    - [ ] Attach tar.bz2
-    - [ ] Attach manual (renamed with version number)
+- [ ] Push tag to master
 - Update website
     - [ ] Write summary version of changelog as blog post
     - [ ] Copy and post manual, update latest and menu links
