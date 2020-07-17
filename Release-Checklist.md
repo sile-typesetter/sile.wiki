@@ -81,11 +81,10 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - [ ] Re-fetch tooling
 - [ ] Configure
 - [ ] Cut release
-- [ ] Make source
 - [ ] Push tag to master
 - Update website
-    - [ ] Write summary version of changelog as blog post
-    - [ ] Copy and post manual, update latest and menu links
+    - [ ] Copy changelog and prefix with a summary as a blog post
+    - [ ] Copy and post manual, update 'latest' symlink and menu links
     - [ ] Tweak summary and edit into Github release notes
 - Update distro packages
     - [ ] Arch Linux
