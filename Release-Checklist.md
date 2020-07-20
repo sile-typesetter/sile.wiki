@@ -89,8 +89,8 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - Update distro packages
     - [ ] Arch Linux
     - [ ] Void Linux: [Pull Request](https://github.com/void-linux/void-packages/pull/18306)
-    - [ ] NixOS: [Pull Request]()
-    - [ ] Homebrew: [Pull Request](https://github.com/Homebrew/homebrew-core/pull/53500)
+    - [ ] NixOS: <!-- [Pull Request]() -->
+    - [ ] Homebrew: <!-- [Pull Request]() -->
     - [ ] BSD Ports: [mailing list thread](https://marc.info/?t=157907840200001)
     - [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
     - [ ] Docker
