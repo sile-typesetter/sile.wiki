@@ -85,14 +85,15 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - Update website
     - [ ] Copy changelog and prefix with a summary as a blog post
     - [ ] Copy and post manual, update 'latest' symlink and menu links
-    - [ ] Tweak summary and edit into Github release notes
+    - [ ] Tweak summary and edit into GitHub release notes
 - Update distro packages
-    - [ ] Arch Linux
-    - [ ] Void Linux: [Pull Request](https://github.com/void-linux/void-packages/pull/18306)
-    - [ ] NixOS: <!-- [Pull Request]() -->
-    - [ ] Homebrew: <!-- [Pull Request]() -->
-    - [ ] BSD Ports: [mailing list thread](https://marc.info/?t=157907840200001)
+    - [ ] Arch Linux: [aur](https://aur.archlinux.org/packages/sile)
+    - [ ] Homebrew: <!-- [pull request]() -->
+    - [ ] NixOS: <!-- [pull request]() -->
     - [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
-    - [ ] Docker
+    - [ ] Docker: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
+    - [ ] NetBSD: <!-- https://pkgsrc.se/print/sile -->
+    - [ ] Void Linux: [pull request](https://github.com/void-linux/void-packages/pull/18306)
+    - [ ] OpenBSD: [mailing list thread](https://marc.info/?t=157907840200001)
 - [ ] Shuffle milestones
 - [ ] Eat cake
