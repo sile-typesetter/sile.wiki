@@ -95,5 +95,7 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] NetBSD: <!-- https://pkgsrc.se/print/sile -->
     - [ ] Void Linux: [pull request](https://github.com/void-linux/void-packages/pull/18306)
     - [ ] OpenBSD: [mailing list thread](https://marc.info/?t=157907840200001)
+- Bump downstream projects
+    - [ ] [FontProof](https://github.com/sile-typesetter/fontproof) (Docker image base plus CI matrix)
 - [ ] Shuffle milestones
 - [ ] Eat cake
