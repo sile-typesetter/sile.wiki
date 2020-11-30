@@ -92,7 +92,7 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] NixOS: <!-- [pull request]() -->
     - [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
     - [ ] Docker: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
-    - [ ] NetBSD: <!-- https://pkgsrc.se/print/sile -->
+    - [ ] NetBSD: <!-- pinging @jsonn re [pkgsrc](https://pkgsrc.se/print/sile) -->
     - [ ] Void Linux: [pull request](https://github.com/void-linux/void-packages/pull/18306)
     - [ ] OpenBSD: [mailing list thread](https://marc.info/?t=157907840200001)
 - Bump downstream projects
