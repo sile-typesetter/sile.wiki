@@ -15,34 +15,34 @@ eval \$(ssh-agent)
 EOF
 
 # map a host user to the home directory so we have GPG keys and a stable build dir
-lxc launch images:ubuntu/focal sile-focal -c security.privileged=true
-lxc config device add sile-focal home disk source=$HOME path=/home/ubuntu
-printf "uid $(id -u) 1000\ngid $(id -g) 1000" | lxc config set sile-focal raw.idmap -
+lxc launch images:ubuntu/groovy sile-groovy -c security.privileged=true
+lxc config device add sile-groovy home disk source=$HOME path=/home/ubuntu
+printf "uid $(id -u) 1000\ngid $(id -g) 1000" | lxc config set sile-groovy raw.idmap -
 
 # install build tools
-lxc exec sile-focal -- apt-get install -y gpg wget bzr devscripts equivs software-properties-common
+lxc exec sile-groovy -- apt-get install -y gpg wget bzr devscripts equivs software-properties-common
 
 # add own PPA for deps
-lxc exec sile-focal -- add-apt-repository ppa:sile-typesetter/sile
+lxc exec sile-groovy -- add-apt-repository ppa:sile-typesetter/sile
 
 # make it easier for GPG to get passphrase from nested container + shell
 echo "pinentry-mode loopback" >> ~/.gnupg/gpg.conf
 
 # enter vm
-lxc exec sile-focal -- su ubuntu -l
+lxc exec sile-groovy -- su ubuntu -l
 
 # login to launchpad
 bzr launchpad-login alerque
 
 # get & extract source of the thing you'll build
-wget https://github.com/sile-typesetter/sile/releases/download/v0.10.4/sile-0.10.4.tar.bz2
+wget https://github.com/sile-typesetter/sile/releases/download/v0.10.15/sile-0.10.15.tar.xz
 
 # move to debian source name
-mv sile-0.10.4.tar.bz2 sile_0.10.4.orig.tar.bz2
+mv sile-0.10.15.tar.xz sile_0.10.15.orig.tar.xz
 
 # extract and enter
-tar xfvj sile_0.10.4.orig.tar.bz2
-cd sile-0.10.4
+tar xfva sile_0.10.15.orig.tar.xz
+cd sile-0.10.15
 
 # clone bzr repo of debian build
 bzr branch --use-existing-dir lp:sile .
@@ -61,10 +61,10 @@ debuild -S -sA
 
 # save packaging changes
 bzr diff
-bzr commit -m "Update to v0.10.4"
+bzr commit -m "Update groovy to v0.10.15"
 bzr push :parent
 
 # updload artifacts
 cd ..
-dput ppa:sile-typesetter/sile sile_0.10.4-0sile1_source.changes
+dput ppa:sile-typesetter/sile sile_0.10.15-1ppa1~ubuntu20.10_source.changes
 ```
