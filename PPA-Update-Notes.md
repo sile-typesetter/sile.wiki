@@ -1,3 +1,5 @@
+From scratch:
+
 ```bash
 # setup vm
 pacman -S lxd
@@ -20,7 +22,7 @@ lxc config device add sile-groovy home disk source=$HOME path=/home/ubuntu
 printf "uid $(id -u) 1000\ngid $(id -g) 1000" | lxc config set sile-groovy raw.idmap -
 
 # install build tools
-lxc exec sile-groovy -- apt-get install -y gpg wget bzr devscripts equivs software-properties-common
+lxc exec sile-groovy -- apt-get install -y gpg curl wget bzr devscripts equivs software-properties-common
 
 # add own PPA for deps
 lxc exec sile-groovy -- add-apt-repository ppa:sile-typesetter/sile
@@ -28,17 +30,20 @@ lxc exec sile-groovy -- add-apt-repository ppa:sile-typesetter/sile
 # make it easier for GPG to get passphrase from nested container + shell
 echo "pinentry-mode loopback" >> ~/.gnupg/gpg.conf
 
-# enter vm
-lxc exec sile-groovy -- su ubuntu -l
-
 # login to launchpad
 bzr launchpad-login alerque
 
-# get & extract source of the thing you'll build
-wget https://github.com/sile-typesetter/sile/releases/download/v0.10.15/sile-0.10.15.tar.xz
+# Make sure bzr knows who we are
+bzr whoami "Caleb Maclennan <caleb@alerque.com>"
+```
 
-# move to debian source name
-mv sile-0.10.15.tar.xz sile_0.10.15.orig.tar.xz
+From previous:
+```bash
+# enter vm
+lxc exec sile-groovy -- su ubuntu -l
+
+# get & extract source of the thing you'll build
+curl -fsSL https://github.com/sile-typesetter/sile/releases/download/v0.10.15/sile-0.10.15.tar.xz -o sile_0.10.15.orig.tar.xz
 
 # extract and enter
 tar xfva sile_0.10.15.orig.tar.xz
@@ -49,9 +54,6 @@ bzr branch --use-existing-dir lp:sile .
 
 # install all build deps
 sudo mk-build-deps -i
-
-# Make sure bzr knows who we are
-bzr whoami "Caleb Maclennan <caleb@alerque.com>"
 
 # update debian changelog with new entry
 dch -i
