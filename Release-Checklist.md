@@ -87,15 +87,15 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] Copy and post manual, update 'latest' symlink and menu links
     - [ ] Tweak summary and edit into GitHub release notes
 - Update distro packages
-    - [ ] Arch Linux: [aur](https://aur.archlinux.org/packages/sile)
+    - [ ] Arch Linux: <!-- [aur](https://aur.archlinux.org/packages/sile) -->
     - [ ] Homebrew: <!-- [pull request]() -->
     - [ ] NixOS: <!-- [pull request]() -->
-    - [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
-    - [ ] Docker: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
+    - [ ] Ubuntu: <!-- [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile) -->
+    - [ ] Docker: <!-- [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags) -->
 	- [ ] GHCR: <!-- [versions](https://github.com/orgs/sile-typesetter/packages/container/sile/versions) -->
     - [ ] NetBSD: <!-- pinging @jsonn re [pkgsrc](https://pkgsrc.se/print/sile) -->
-    - [ ] Void Linux: [pull request](https://github.com/void-linux/void-packages/pull/18306)
-    - [ ] OpenBSD: [mailing list thread](https://marc.info/?t=157907840200001)
+    - [ ] Void Linux: <!-- [pull request](https://github.com/void-linux/void-packages/pull/18306) -->
+    - [ ] OpenBSD: <!-- [mailing list thread](https://marc.info/?t=157907840200001) -->
 - Bump downstream projects
     - [ ] [FontProof](https://github.com/sile-typesetter/fontproof) (Docker image base plus CI matrix)
 - [ ] Shuffle milestones
