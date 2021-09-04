@@ -92,9 +92,9 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 	- [ ] Arch Linux AUR: [AUR/sile-luajit](https://aur.archlinux.org/packages/sile-luajit) <!-- [pull request]() -->
     - [ ] Homebrew: [Formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb) <!-- [pull request]() -->
     - [ ] NixOS: [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/typesetting/sile/default.nix) <!-- [pull request]() -->
-    - [ ] Ubuntu: <!-- [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile) -->
-    - [ ] Docker Hub: <!-- [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags) -->
-	- [ ] GHCR: <!-- [versions](https://github.com/orgs/sile-typesetter/packages/container/sile/versions) -->
+	- [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
+	- [ ] Docker Hub: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
+	- [ ] GHCR: [versions](https://github.com/orgs/sile-typesetter/packages/container/sile/versions)
     - [ ] NetBSD: <!-- pinging @jsonn re [pkgsrc](https://pkgsrc.se/print/sile) -->
     - [ ] Void Linux: <!-- [pull request](https://github.com/void-linux/void-packages/pull/18306) -->
     - [ ] OpenBSD: <!-- [mailing list thread](https://marc.info/?t=157907840200001) -->
