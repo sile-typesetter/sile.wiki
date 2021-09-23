@@ -22,7 +22,7 @@ The other compelling two features of SILE are its support for complex frame-base
 
 ### Does it support mathematics?
 
-Not yet. I understand that mathematics is important in scientific typesetting, but SILE is targeting a particular niche in the humanities. That said, it's not impossible, and it should not be difficult for someone to port MathJax from Javascript to Lua and implement mathematical typesetting as an add-on package.
+Yes, although not all possible mathematical notations are implemented yet. See the documentation of the `math` package in the manual for more information.
 
 ### Can I go from SILE to HTML/EPUB/etc.?
 
