@@ -77,16 +77,17 @@
 
 See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Release-Checklist) for howto, this is just a checklist version:
 
-- [ ] Pass all tests
 - [ ] Spring clean
 - [ ] Re-fetch tooling
-- [ ] Configure
+- [ ] Configure and build
+- [ ] Pass all tests
 - [ ] Cut release
 - [ ] Push tag to master
 - Update website
     - [ ] Copy changelog and prefix with a summary as a blog post
     - [ ] Copy and post manual, update 'latest' symlink and menu links
     - [ ] Tweak summary and edit into GitHub release notes
+    - [ ] Drop devel flag from any examples that were using it
 - Update downstream distro packages
 	- [ ] Arch Linux official: [community/sile](https://archlinux.org/packages/community/x86_64/sile/)
 	- [ ] Arch Linux AUR: [AUR/sile-luajit](https://aur.archlinux.org/packages/sile-luajit) <!-- [pull request]() -->
