@@ -1,3 +1,7 @@
+The following is largely obsolete. For bumps I am using [this script](https://github.com/alerque/que-utils/blob/master/bin/ppa_foo.sh). Keeping for reference, but probably not the place to start...
+
+-------------
+
 From scratch:
 
 ```bash
