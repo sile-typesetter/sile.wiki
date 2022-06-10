@@ -84,15 +84,15 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - [ ] Cut release
 - [ ] Push tag to master
 - Update website
-    - [ ] Copy changelog and prefix with a summary as a blog post
     - [ ] Copy and post manual, update 'latest' symlink and menu links
-    - [ ] Tweak summary and edit into GitHub release notes
-    - [ ] Drop devel flag from any examples that were using it
+    - [ ] Copy changelog and prefix with a summary as a blog post
+    - [ ] Tweak summary for gfm and edit into GitHub release notes
 - Update downstream distro packages
 	- [ ] Arch Linux official: [community/sile](https://archlinux.org/packages/community/x86_64/sile/)
-	- [ ] Arch Linux AUR: [AUR/sile-luajit](https://aur.archlinux.org/packages/sile-luajit) <!-- [pull request]() -->
-    - [ ] Homebrew: [Formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb) <!-- [pull request]() -->
-    - [ ] NixOS: [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/typesetting/sile/default.nix) <!-- [pull request]() -->
+	- [ ] Arch Linux AUR: [AUR/sile-luajit](https://aur.archlinux.org/packages/sile-luajit) <!-- – [pull request]() -->
+    - [ ] Homebrew: [Formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb) <!-- – [pull request]() -->
+    - [ ] NixOS: [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/typesetting/sile/default.nix) <!-- – [pull request]() -->
+		- [ ] Drop devel flag from any website examples that were using it
 	- [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
 	- [ ] Docker Hub: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
 	- [ ] GHCR: [versions](https://github.com/orgs/sile-typesetter/packages/container/sile/versions)
@@ -101,5 +101,6 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] OpenBSD: <!-- [mailing list thread](https://marc.info/?t=157907840200001) -->
 - Bump downstream projects
     - [ ] [FontProof](https://github.com/sile-typesetter/fontproof) (Docker image base plus CI matrix)
+    - [ ] [CaSILE](https://github.com/sile-typesetter/casile) (check, consider patch release)
 - [ ] Shuffle milestones
 - [ ] Eat cake
