@@ -27,8 +27,8 @@ make test CLEAN=true
 It can also produce preview PDFs of the test files for visual inspection; to rebuild these, use
 
 ```sh
-make test_previews
-make test_previews TESTSRCS=tests/absmin.xml
+make regression_previews
+make regression_previews TESTSRCS=tests/absmin.xml
 ```
 
 To manually fix up a test expectation (declaring, after you've inspected the PDF) that the output is acceptable, regenerate it and commit the result in a dedicated commit:
