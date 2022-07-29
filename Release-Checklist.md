@@ -77,12 +77,16 @@
 
 See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Release-Checklist) for howto, this is just a checklist version:
 
+- [ ] Shuffle any issues being put off to future milestones
+- [ ] Close all issues in current milestone (except this one)
 - [ ] Spring clean
 - [ ] Re-fetch tooling
 - [ ] Configure and build
 - [ ] Pass all tests
+    - [ ] Remote CI
+    - [ ] Local
 - [ ] Cut release
-- [ ] Push tag to master
+- [ ] Push release commit & tag to master
 - Update website
     - [ ] Copy and post manual, update 'latest' symlink and menu links
     - [ ] Copy changelog and prefix with a summary as a blog post
@@ -102,5 +106,6 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - Bump downstream projects
     - [ ] [FontProof](https://github.com/sile-typesetter/fontproof) (Docker image base plus CI matrix)
     - [ ] [CaSILE](https://github.com/sile-typesetter/casile) (check, consider patch release)
-- [ ] Shuffle milestones
 - [ ] Eat cake
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/sile.svg)](https://repology.org/project/sile/versions)
