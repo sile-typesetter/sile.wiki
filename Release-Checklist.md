@@ -80,7 +80,7 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - [ ] Shuffle any issues being put off to future milestones
 - [ ] Close all issues in current milestone (except this one)
 - [ ] Spring clean
-- [ ] Re-fetch tooling
+    - [ ] Re-fetch tooling
 - [ ] Configure and build
 - [ ] Pass all tests
     - [ ] Remote CI
@@ -96,11 +96,11 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 	- [ ] Arch Linux AUR: [AUR/sile-luajit](https://aur.archlinux.org/packages/sile-luajit) <!-- – [pull request]() -->
     - [ ] Homebrew: [Formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb) <!-- – [pull request]() -->
     - [ ] NixOS: [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/typesetting/sile/default.nix) <!-- – [pull request]() – [tracker](https://nixpk.gs/pr-tracker.html?pr=) -->
-		- [ ] Drop devel flag from any website examples that were using it
-	- [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
-	- [ ] Docker Hub: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
-	- [ ] GHCR: [versions](https://github.com/orgs/sile-typesetter/packages/container/sile/versions)
-	- [ ] openSUSE: <!-- pinging @Pi-Cla re [specfile](https://build.opensuse.org/package/show/home:Pi-Cla/sile) -->
+        - [ ] Drop devel flag from any website examples that were using it
+    - [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
+    - [ ] Docker Hub: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
+    - [ ] GHCR: [versions](https://github.com/orgs/sile-typesetter/packages/container/sile/versions)
+    - [ ] openSUSE: <!-- pinging @Pi-Cla re [specfile](https://build.opensuse.org/package/show/openSUSE%3AFactory/sile) -->
     - [ ] NetBSD: <!-- pinging @jsonn re [pkgsrc](https://pkgsrc.se/print/sile) -->
     - [ ] Void Linux: <!-- [pull request](https://github.com/void-linux/void-packages/pull/18306) -->
     - [ ] OpenBSD: <!-- [mailing list thread](https://marc.info/?t=157907840200001) -->
