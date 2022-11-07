@@ -8,9 +8,13 @@ Format today's date in a variety of user-friendly (language-aware) ways.
 
 Packages for quotes, poetry, etc.
 
+_UPDATE: 3rd-party collection [resilient.sile](https://github.com/Omikhleia/resilient.sile) includes blockquotes, and poetry (and prosody, etc.) --- Still, some improvements and ideas from other minds could be useful._
+
 ## Cross-references
 
 Understand how infonodes work; read chapter 10 of the documentation and `packages/tableofcontents.lua`. Save an infonode when you see a `\label` command and refer back to it (in the same way that table of contents does) when you see a `\ref` command. Bonus points for using the PDF library to add hyperlinks.
+
+_UPDATE: 3rd-party package [labelrefs.sile](https://github.com/Omikhleia/labelrefs.sile) just does that, and more. There's a basic mechanism for other packages to subscribe to references, which can certainly be improved._
 
 ## BibSILE
 
