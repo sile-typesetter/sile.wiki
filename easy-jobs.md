@@ -19,11 +19,3 @@ Parse BibTeX files using an EPNF grammar. Create bibliography style files which 
 ## TikZ
 
 [TikZ](http://sourceforge.net/projects/pgf/) is written in Lua. Add an interface to it.
-
-## Math support
-
-(Not, by any means, an easy job.)
-
-* Port MathJax to Lua.
-* ???
-* Profit!
