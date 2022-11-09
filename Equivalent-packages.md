@@ -11,6 +11,7 @@
 * TikZ ([#437](../issues/437))
 * tables ([#45](../issues/45))
   - [ctable](https://www.ctan.org/pkg/ctable)
+  - [booktabs](https://ctan.org/pkg/booktabs)
   - [tabu](https://www.ctan.org/pkg/tabu)
 
   _UPDATE: 3rd-party package [ptable.sile](https://github.com/Omikhleia/ptable.sile) is a possible way for addressing
