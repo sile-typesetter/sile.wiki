@@ -10,7 +10,7 @@ Packages for quotes, poetry, etc.
 
 _UPDATE: 3rd-party collection [resilient.sile](https://github.com/Omikhleia/resilient.sile) includes blockquotes, and poetry (and prosody, etc.) --- Still, some improvements and ideas from other minds could be useful._
 
-_UPDATE: Of course, actual _real_ typography for poetry and quotes is NOT an [easy task](https://github.com/sile-typesetter/sile/discussions/1602).
+_UPDATE: Of course, actual _real_ typography for poetry and quotes is NOT an [easy task](https://github.com/sile-typesetter/sile/discussions/1602)._
 
 ## Cross-references
 
