@@ -3,7 +3,6 @@
 Contents:
 
 * [[FAQ|faq]] - check here for installation problems!
-* [[Easy jobs|easy-jobs]]
 * [[Implementation Notes]]
 * [[Equivalent packages]] - packages from LaTeX/conTeXt worth porting
 * [[Release Checklist]]
