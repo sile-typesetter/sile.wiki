@@ -101,6 +101,7 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] Docker Hub: [tags](https://hub.docker.com/repository/docker/siletypesetter/sile/tags)
     - [ ] GHCR: [versions](https://github.com/orgs/sile-typesetter/packages/container/sile/versions)
     - [ ] openSUSE: <!-- pinging @Pi-Cla re [specfile](https://build.opensuse.org/package/show/openSUSE%3AFactory/sile) -->
+    - [ ] Fedora: <!-- pinging @hegjon re [copr](https://copr.fedorainfracloud.org/coprs/jonny/SILE/) -->
     - [ ] NetBSD: <!-- pinging @jsonn re [pkgsrc](https://pkgsrc.se/print/sile) -->
     - [ ] Void Linux: <!-- [pull request](https://github.com/void-linux/void-packages/pull/18306) -->
     - [ ] OpenBSD: <!-- [mailing list thread](https://marc.info/?t=157907840200001) -->
