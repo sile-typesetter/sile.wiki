@@ -111,3 +111,6 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 - [ ] Eat cake
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/sile.svg)](https://repology.org/project/sile/versions)
+
+Previous checklist: <!-- #NNN ([release](https://github.com/sile-typesetter/sile/releases/tag/vX.Y.Z)) -->
+<!-- [This release](https://github.com/sile-typesetter/sile/releases/tag/vX.Y.Z) -->
