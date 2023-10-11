@@ -92,8 +92,8 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] Copy changelog and prefix with a summary as a blog post
     - [ ] Tweak summary for gfm and edit into GitHub release notes
 - Update downstream distro packages
-    - [ ] Arch Linux: [community/sile](https://archlinux.org/packages/community/x86_64/sile/)
-    - [ ] Homebrew: [Formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/sile.rb) <!-- – [pull request]() -->
+    - [ ] Arch Linux: [extra/sile](https://archlinux.org/packages/extra/x86_64/sile/)
+    - [ ] Homebrew: [Formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/s/sile.rb) <!-- – [pull request]() -->
     - [ ] NixOS: [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/typesetting/sile/default.nix) <!-- – [pull request]() – [tracker](https://nixpk.gs/pr-tracker.html?pr=) -->
         - [ ] Drop devel flag from any website examples that were using it
     - [ ] Ubuntu: [ppa](https://launchpad.net/~sile-typesetter/+archive/ubuntu/sile)
