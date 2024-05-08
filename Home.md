@@ -1,10 +1,13 @@
-**Notice!** This wiki contains notes aimed at *developers*; users are encouraged to start with [the SILE home page](http://www.sile-typesetter.org/).
+## Contents aimed at users
 
-Contents:
+Users are encouraged to start with [the SILE home page](http://www.sile-typesetter.org/).
 
 * [[FAQ|faq]] - check here for installation problems!
-* [[Implementation Notes]]
+
+## Contents aimed at developers
+
 * [[Equivalent packages]] - packages from LaTeX/conTeXt worth porting
+* [[Implementation Notes]]
 * [[Release Checklist]]
 * [[STD to Penlight Migration]]
 * How to use the [[Test Suite]]
