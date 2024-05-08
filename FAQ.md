@@ -30,6 +30,37 @@ The other compelling two features of SILE are its support for complex frame-base
 
 Yes, both in TeX-like format and in (as a subset of) MathML, although not all possible mathematical notations are implemented yet. See the documentation of the `math` package in the manual for more information.
 
+### SILE and input formats
+
+#### So I must learn a custom/proprietary language for typesetting with SILE?
+
+Not necessarily.
+
+The default SILE distribution includes an input language known as "SIL," which actually comes in two different "flavors":
+ - The "TeX-like" SIL syntax flavor, loosely inspired by LaTeX but with notable deviations and different design choices.
+ - The "XML" SIL syntax flavor, presented in XML format (obviously) for direct processing.
+
+It is true that SIL is a proprietary language. If you want, say, to emphasize some text, you would use `\em{...}` (in TeX-like SIL flavor) or `<em>...</em>` (in XML syntax)...
+
+But wait! SILE actually supports other input formats, and 3rd-party packages can also add their own input formats.
+Thus, SILE is quite versatile and not tied to the default SIL syntax.
+
+#### Which XML schemas are supported?
+
+Well, arbitrary XML content may be processed with appropriate package support. It sounds easy when put in those terms, and it is quite true. But of course, most XML document formats are fairly large and complex specifications. Thus, implementing support for them may not be as straightforward as it initially appears.
+
+Yet, the SILE distribution includes support for (a subset of) the [DocBook](https://docbook.org/) specification.
+There are also existing 3rd-party packages providing support for other XML schemas, such as:
+ - Specific subsets of the [TEI](https://tei-c.org/) specifications,
+ - [USX](https://app.thedigitalbiblelibrary.org/static/docs/usx/index.html) Unified Scripture XML.
+
+#### Can I rather use a simpler lightweight markup language?
+
+Absolutely! SILE is flexible and can be extended to support other markup languages, beyond XML.
+ 
+For instance, there is a 3rd-party collection of modules for Markdown and Djot.
+Additionally, other third-party components enable support for other input formats, such as a YAML-based "master document" format.
+
 ### SILE and output formats
 
 #### Can I go from SILE to HTML/EPUB/etc.?
@@ -48,7 +79,7 @@ There aren't classes for HTML/EPUB at the moment, and partly that's because I do
 
 We wanted an interpreted language to allow for modifying the internals on the fly. Initial drafts were done in Javascript (and this can still be found in the repository history!) but Lua allowed for easier interface with external shaping and output libraries, and of course the fact that there is already a community of people messing about with typesetting in Lua is quite helpful.
 
-### Miscellanous
+### Miscellaneous
 
 #### Comments about ugly output
 
