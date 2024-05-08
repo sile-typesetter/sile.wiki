@@ -1,6 +1,8 @@
+There are several packages from the LaTeX/conTeXt world that are worth considering for porting to SILE, or providing an equivalent set of features. This list is not exhaustive.
+
 * floating figures (see [#458](../issues/458))
   - built-in in LaTeX (placement on separate page with collected floats, top of split page, floats at the end)
-  - [placeins](https://www.ctan.org/pkg/placeins) for ``\\FloatBarrier``
+  - [placeins](https://www.ctan.org/pkg/placeins) for `\FloatBarrier`
 * text flow around figure in paragraph (drop caps as special case [#394](../issues/394))
   - [wrapfig](https://www.ctan.org/pkg/wrapfig) in LaTeX
   - [lettrine](https://www.ctan.org/pkg/lettrine) for drop caps
@@ -14,7 +16,6 @@
   - NOTE: Some niche areas are covered by 3rd-party packages:
      - [piecharts.sile](https://github.com/Omikhleia/piecharts.sile) (Pie charts)
      - [embedders.sile](https://github.com/Omikhleia/embedders.sile) (Graphviz DOT, Lilypond)
-
 
 * tables ([#45](../issues/45))
   - [ctable](https://www.ctan.org/pkg/ctable)
