@@ -6,6 +6,7 @@ Users are encouraged to start with [the SILE home page](http://www.sile-typesett
 
 ## Contents aimed at developers
 
+* [[Contributing]] - some non-binding guidelines
 * [[Equivalent packages]] - packages from LaTeX/conTeXt worth porting
 * [[Implementation Notes]]
 * [[Release Checklist]]
