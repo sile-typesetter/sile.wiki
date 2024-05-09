@@ -2,6 +2,14 @@ Your participation is vital for our community to thrive and evolve. You're encou
 
 Below are some non-binding contribution guidelines to assist you.
 
+## Regarding questions
+
+In addition to issue reports, there are several avenues for engaging in discussions:
+
+ - GitHub [Discussions](https://github.com/sile-typesetter/sile/discussions)
+ - Particularly noteworthy is the [Questions & Answers](https://github.com/sile-typesetter/sile/discussions/categories/q-a) section.
+ - Additionally, feel free to join our [Gitter](https://app.gitter.im/#/room/#sile-typesetter_sile:gitter.im) channel.
+
 ## Regarding new issues and PRs
 
 We welcome your Pull Requests (PRs) with pleasure.
