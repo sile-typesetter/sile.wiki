@@ -79,10 +79,45 @@ There aren't classes for HTML/EPUB at the moment, and partly that's because I do
 
 We wanted an interpreted language to allow for modifying the internals on the fly. Initial drafts were done in Javascript (and this can still be found in the repository history!) but Lua allowed for easier interface with external shaping and output libraries, and of course the fact that there is already a community of people messing about with typesetting in Lua is quite helpful.
 
-### Miscellaneous
+### Questions on "ugly" output
 
-#### Comments about ugly output
+#### Some lines are overflowing my page margin!
 
-> Urgh! The space between lines is inconsistent!
+Sometimes, a line cannot be broken in a way that would fit the line width, and overflows the margin (i.e. right margin in LTR writing systems).
+
+It is a common issue, especially with small line/column widths, and long words.
+
+The standard line breaking algorithm in SILE is based on constraints-based the Knuth-Plass algorithm.
+Overflows occur when a line cannot be adjusted within the defined constraints.
+
+Depending on the language, suitable hyphenation points are not always available.
+In the classical scenario, the only elements that can shrink or stretch are the spaces.
+
+Sometimes, this issue is caused by an unknown or foreign word.
+ - Switching to a language with appropriate hyphenation patterns can help.
+ - Adding hyphenation patterns can also help: `\hyphenator:add-exceptions{lower-case-word}`
+ More generally, allowing more stretching and shrinking can help 
+
+Most of the time, the only solution is to allow more stretching and shrinking, by relaxing some constraints.
+
+Several parameters control the line breaking algorithm.
+This includes:
+ - `linebreak.tolerance` (default: 500)
+ - `linebreak.emergencyStretch` (default: disabled)
+
+So you can try setting the tolerance to 1000 or 2000, and/or enabling the emergencyStretch.
+
+```
+\set[parameter=linebreak.emergencyStretch,value=1em]
+\set[parameter=linebreak.tolerance,value=2000]
+```
+
+the emergencyStretch is applied only when the line would otherwise have failed to be within the tolerance, so it often gives better results.
+The tolerance is global, applied to all lines in a paragraph, so it is better to keep it unchanged, unless you have no other choice.
+ 
+Refer to the SILE manual for more details on the line breaking algorithm and its parameters.
+Happy tuning!
+
+#### The space between lines is inconsistent!
 
 Yes; I bet you never noticed that TeX does this too. Spacing between lines is governed by the descenders in the upper line, the value of the `baselineskip` and `lineskip` parameters, and the stretch value of the `parskip` parameter. If you want consistent interline spacing, you could set `parskip`'s stretch component to zero; you could also try turning on grid typesetting.
