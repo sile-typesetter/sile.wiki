@@ -2,7 +2,7 @@
 
 Users are encouraged to start with [the SILE home page](http://www.sile-typesetter.org/).
 
-* [[Frequently Asked Questions|FAQ]] - check here for installation problems!
+* [[Frequently Asked Questions|FAQ]]
 
 ## Contents aimed at developers
 
