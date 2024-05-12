@@ -33,17 +33,17 @@ Philip Graham Ryken, _Aklanma,_ Via Christus Yayınları, 2022. ISBN 978-605-806
 
 Thabiti Anyabwile & J. Ligon Duncan, _Vaftiz ve Rab’bin Sofrası_, Via Christus Yayınları, 2022. ISBN 978-605-80661-3-7.
 
-### Unregistered Works
+## Unregistered Works
 
 _This section showcases documents intended for technical demonstrations or manual examples related to SILE itself. These works are not formally registered and are primarily meant for instructional purposes. If you contribute to this section, please ensure a URL is given._
 
-#### Technical manuals
+### Technical manuals
 
 _The _re·sil·ient_ collection of classes & packages for SILE: User Guide._ URL https://www.calameo.com/books/0073493380301d2d84340
 
 _Markdown and Djot to PDF with SILE: Ultimate Guide & Showcase Document._ URL https://www.calameo.com/books/007349338f6a46a6b6fb5
 
-#### Demonstrations & Showcases
+### Demonstrations & Showcases
 
 H. P. Lovecraft, _Quelques nouvelles fantastiques._ URL https://www.calameo.com/books/007349338e0ad825f365a
 
