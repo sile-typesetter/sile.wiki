@@ -35,7 +35,7 @@ Thabiti Anyabwile & J. Ligon Duncan, _Vaftiz ve Rab’bin Sofrası_, Via Christu
 
 ## Unregistered Works
 
-_This section showcases documents intended for technical demonstrations or manual examples related to SILE itself. These works are not formally registered and are primarily meant for instructional purposes. If you contribute to this section, please ensure a URL is given._
+_This section showcases documents intended for technical demonstrations or manual examples related to SILE itself. These works are not formally registered and are primarily meant for instructional purposes. If you contribute to this section, please ensure a URL is given, where the work can be read!_
 
 ### Technical manuals
 
