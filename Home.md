@@ -3,6 +3,7 @@
 Users are encouraged to start with [the SILE home page](http://www.sile-typesetter.org/).
 
 * [[Frequently Asked Questions|FAQ]]
+* [[Works composed with SILE]] - Published works and showcases
 
 ## Contents aimed at developers
 
