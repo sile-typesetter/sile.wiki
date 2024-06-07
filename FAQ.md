@@ -96,7 +96,6 @@ In the classical scenario, the only elements that can shrink or stretch are the 
 Sometimes, this issue is caused by an unknown or foreign word.
  - Switching to a language with appropriate hyphenation patterns can help.
  - Adding hyphenation patterns can also help: `\hyphenator:add-exceptions{lower-case-word}`
- More generally, allowing more stretching and shrinking can help 
 
 Most of the time, the only solution is to allow more stretching and shrinking, by relaxing some constraints.
 
