@@ -87,6 +87,8 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
     - [ ] Local
 - [ ] Cut release
 - [ ] Push release commit & tag to master
+- [ ] Download release artifacts, GPG sign, and upload signatures
+- [ ] Publish release build to [craties.io](https://crates.io/crates/sile)
 - Update website
     - [ ] Copy and post manual, update 'latest' symlink and menu links
     - [ ] Copy changelog and prefix with a summary as a blog post
