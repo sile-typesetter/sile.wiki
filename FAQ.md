@@ -77,7 +77,7 @@ There aren't classes for HTML/EPUB at the moment, and partly that's because I do
 
 #### Why Lua?
 
-We wanted an interpreted language to allow for modifying the internals on the fly. Initial drafts were done in Javascript (and this can still be found in the repository history!) but Lua allowed for easier interface with external shaping and output libraries, and of course the fact that there is already a community of people messing about with typesetting in Lua is quite helpful.
+We wanted an interpreted language to allow for modifying the internals on the fly. Initial drafts were done in JavaScript (and this can still be found in the repository history!) but Lua allowed for easier interface with external shaping and output libraries, and of course the fact that there is already a community of people messing about with typesetting in Lua is quite helpful.
 
 ### Questions on "ugly" output
 
@@ -87,7 +87,7 @@ Sometimes, a line cannot be broken in a way that would fit the line width, and o
 
 It is a common issue, especially with small line/column widths, and long words.
 
-The standard line breaking algorithm in SILE is based on constraints-based the Knuth-Plass algorithm.
+The standard line breaking algorithm in SILE is based on the constraints-based Knuth-Plass algorithm.
 Overflows occur when a line cannot be adjusted within the defined constraints.
 
 Depending on the language, suitable hyphenation points are not always available.
@@ -104,14 +104,14 @@ This includes:
  - `linebreak.tolerance` (default: 500)
  - `linebreak.emergencyStretch` (default: disabled)
 
-So you can try setting the tolerance to 1000 or 2000, and/or enabling the emergencyStretch.
+So you can try setting the tolerance to 1000 or 2000, and/or enabling the emergency stretch.
 
 ```
 \set[parameter=linebreak.emergencyStretch,value=1em]
 \set[parameter=linebreak.tolerance,value=2000]
 ```
 
-the emergencyStretch is applied only when the line would otherwise have failed to be within the tolerance, so it often gives better results.
+the emergency stretch is applied only when the line would otherwise have failed to be within the tolerance, so it often gives better results.
 The tolerance is global, applied to all lines in a paragraph, so it is better to keep it unchanged, unless you have no other choice.
  
 Refer to the SILE manual for more details on the line breaking algorithm and its parameters.
