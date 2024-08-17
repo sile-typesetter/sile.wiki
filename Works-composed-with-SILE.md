@@ -51,6 +51,5 @@ H. P. Lovecraft, _Quelques nouvelles fantastiques._ URL https://www.calameo.com/
 
 Alain Lefèvre, _Le conte perdu de Mercure: Tuor et Idril élevés au rang d'astres._ URL https://www.calameo.com/books/007349338dbbca41068c4
 
-
-
+Willis Didier, ed. _A bibliography of Tolkien studies in French & English,_ Le Dragon de Brume. Permanent Online Edition. URL https://www.calameo.com/books/007349338b4c9c76f518f
 
