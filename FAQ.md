@@ -6,7 +6,7 @@
 
 #### So, is this, like, the new TeX? A rewrite of TeX? Better than TeX?
 
-No. Forget TeX. We only mention TeX because that's the easiest way to explain to people what a typesetting engine is. SILE is a typesetting engine. It uses some of TeX's algorithms because they are the best way we know of to get computers to typeset. But it's not TeX.
+No. Forget TeX. We only mention TeX here and there because that's the easiest way to explain to people what a typesetting engine is. SILE is a typesetting engine. It uses some of TeX's algorithms because they are the best way we know of to get computers to typeset. But it's not TeX.
 
 #### But if I have TeX, why would I want this?
 
