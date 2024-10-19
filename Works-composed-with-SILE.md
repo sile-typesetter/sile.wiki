@@ -15,7 +15,7 @@ _Contes et légendes d’Almaq,_ Le Dragon de Brume, 2022. ISBN 978-2-9539896-6-
 
 _On some stars, flowers & places in Middle-earth,_ Le Dragon de Brume, 2023. ISBN 978-2-9539896-7-0.
 
-Turlin, Jean-Rodolphe & Willis, Didier. _On cartography, maps & locations in Middle-earth,_ Le Dragon de Brume, 2024.. ISBN 978-2-9539896-8-1.
+Turlin, Jean-Rodolphe & Willis, Didier. _On cartography, maps & locations in Middle-earth,_ Le Dragon de Brume, 2024. ISBN 978-2-9539896-8-1.
 
 ### [Via Christus Yayınları](https://yayinlar.viachristus.com)
 
