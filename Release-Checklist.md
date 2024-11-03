@@ -79,9 +79,8 @@ See full [release checklist](https://github.com/sile-typesetter/sile/wiki/Releas
 
 ----
 
-<a href="https://repology.org/project/sile/versions"><img align="right" alt="Packaging status" src="https://repology.org/badge/vertical-allrepos/sile.svg" /></a>
-
 Previous: [release vX.Y.Z](https://github.com/sile-typesetter/sile/releases/tag/vX.Y.Z), checklist #NNNN.
+<a href="https://repology.org/project/sile/versions"><img align="right" alt="Packaging status" src="https://repology.org/badge/vertical-allrepos/sile.svg" /></a>
 
 - [ ] Shuffle any issues being put off to future milestones
 - [ ] Close all issues in current milestone (except this one)
