@@ -94,6 +94,7 @@ Previous: [release vX.Y.Z](https://github.com/sile-typesetter/sile/releases/tag/
 - [ ] Push release commit & tag to master
 - [ ] Download release artifacts, GPG sign, and upload signatures
 - [ ] Publish release build to [craties.io](https://crates.io/crates/sile)
+- [ ] Publish rusile library to [craties.io](https://crates.io/crates/rusile)
 - Update website
     - [ ] Copy and post manual, update 'latest' symlink and menu links
     - [ ] Copy changelog and prefix with a summary as a blog post
