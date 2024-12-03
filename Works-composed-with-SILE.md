@@ -41,9 +41,11 @@ _This section showcases documents intended for technical demonstrations or manua
 
 ### Technical manuals
 
-_The _re·sil·ient_ collection of classes & packages for SILE: User Guide._ URL https://www.calameo.com/books/0073493380301d2d84340
+Willis Didier, _The _re·sil·ient_ collection of classes & packages for SILE: User Guide._ URL https://www.calameo.com/books/0073493380301d2d84340
 
-_Markdown and Djot to PDF with SILE: Ultimate Guide & Showcase Document._ URL https://www.calameo.com/books/007349338f6a46a6b6fb5
+Willis Didier, _Markdown and Djot to PDF with SILE: Ultimate Guide & Showcase Document._ URL https://www.calameo.com/books/007349338f6a46a6b6fb5
+
+Willis Didier, _SILE and the Hydra of Maths. Showcase & Critical Assessment 2024,_ Omikhleia, 2024. URL https://drive.google.com/file/d/1kGHIHUU9dsAsMBrGYotPUO0XyDLwD-CF
 
 ### Demonstrations & Showcases
 
@@ -52,4 +54,3 @@ H. P. Lovecraft, _Quelques nouvelles fantastiques._ URL https://www.calameo.com/
 Alain Lefèvre, _Le conte perdu de Mercure: Tuor et Idril élevés au rang d'astres._ URL https://www.calameo.com/books/007349338dbbca41068c4
 
 Willis Didier, ed. _A bibliography of Tolkien studies in French & English,_ Le Dragon de Brume. Permanent Online Edition. URL https://www.calameo.com/books/007349338b4c9c76f518f
-
