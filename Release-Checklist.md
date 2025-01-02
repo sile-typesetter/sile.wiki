@@ -110,7 +110,7 @@ Previous: [release vX.Y.Z](https://github.com/sile-typesetter/sile/releases/tag/
     - [ ] openSUSE: <!-- pinging @Pi-Cla re [specfile](https://build.opensuse.org/package/show/openSUSE%3AFactory/sile) -->
     - [ ] Fedora: <!-- pinging @hegjon re [specfile](https://src.fedoraproject.org/rpms/sile) -->
     - [ ] NetBSD: <!-- pinging @jsonn re [pkgsrc](https://pkgsrc.se/print/sile) -->
-    - [ ] Void Linux: <!-- pinging @Luciogi re [pull request](https://github.com/void-linux/void-packages/pull/51222) -->
+    - [ ] Void Linux: <!-- pinging @Luciogi re [template](https://github.com/void-linux/void-packages/tree/master/srcpkgs/sile) -->
     - [ ] OpenBSD: <!-- [mailing list thread](https://marc.info/?t=157907840200001) -->
 - Bump downstream projects
     - [ ] [FontProof](https://github.com/sile-typesetter/fontproof) (Docker image base plus CI matrix)
