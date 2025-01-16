@@ -3,7 +3,7 @@ Below is a list showcasing some examples of books composed with SILE.
 
 If you are aware of any books composed with SILE, we encourage you to contribute to this page by adding them below.
 
-**Note:** The works listed below were obviously composed at different times, and thus with different versions of SILE. You might notice things in them that would look different (and likely better) with newer version of the software, as some bugs were fixed or new features introduced.
+**Note:** The works listed below were obviously composed at different times, and thus with different versions of SILE. You might notice things in them that would look different (and likely better) with newer versions of the software, as some bugs were fixed or new features introduced.
 
 ## Published Works
 
