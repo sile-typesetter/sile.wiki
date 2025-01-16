@@ -7,15 +7,15 @@ If you are aware of any books composed with SILE, we encourage you to contribute
 
 ## Published Works
 
-_This section features books that have been officially registered with identifiers such as ISBNs or DOIs. If you contribute to this section, please ensure the appropriate identifier is given. Sort by publishers and ascending dates._
+_This section features books that have been officially registered with identifiers such as ISBNs or DOIs. If you contribute to this section, please ensure the appropriate identifier is given. Sort by publishers and ascending dates. Of course, is the book has an authorized online edition, feel free to include the URL_
 
 ### [Le Dragon de Brume](https://sites.google.com/site/dragonbrumeux)
 
 _Contes et légendes d’Almaq,_ Le Dragon de Brume, 2022. ISBN 978-2-9539896-6-3.
 
-_On some stars, flowers & places in Middle-earth,_ Le Dragon de Brume, 2023. ISBN 978-2-9539896-7-0.
+_On some stars, flowers & places in Middle-earth,_ Le Dragon de Brume, 2023. ISBN 978-2-9539896-7-0. URL https://www.calameo.com/books/0073493386f57e16afa49
 
-Turlin, Jean-Rodolphe & Willis, Didier. _On cartography, maps & locations in Middle-earth,_ Le Dragon de Brume, 2024. ISBN 978-2-9539896-8-1.
+Turlin, Jean-Rodolphe & Willis, Didier. _On cartography, maps & locations in Middle-earth,_ Le Dragon de Brume, 2024. ISBN 978-2-9539896-8-1. URL https://www.calameo.com/books/007349338184cd1d182ae
 
 ### [Via Christus Yayınları](https://yayinlar.viachristus.com)
 
@@ -37,7 +37,13 @@ Thabiti Anyabwile & J. Ligon Duncan, _Vaftiz ve Rab’bin Sofrası_, Via Christu
 
 ## Unregistered Works
 
-_This section showcases documents intended for technical demonstrations or manual examples related to SILE itself. These works are not formally registered and are primarily meant for instructional purposes. If you contribute to this section, please ensure a URL is given, where the work can be read!_
+_This section showcases documents intended for online publications (not formally registered, i.e. without ISBN or DOI), and technical demonstrations or showcases related to SILE. If you contribute to this section, please ensure a URL is given, where the work can be read!_
+
+### Online publications
+
+Willis Didier, ed. _A bibliography of Tolkien studies in French & English,_ Le Dragon de Brume. Permanent Online Edition. URL https://www.calameo.com/books/007349338b4c9c76f518f
+
+Eric Evans, _Domain-Driven Design Reference._ URL https://github.com/ul/ddd-reference/blob/main/ddd-reference.pdf
 
 ### Technical manuals
 
@@ -52,7 +58,3 @@ Willis Didier, _SILE and the Hydra of Maths. Showcase & Critical Assessment 2024
 H. P. Lovecraft, _Quelques nouvelles fantastiques._ URL https://www.calameo.com/books/007349338e0ad825f365a
 
 Alain Lefèvre, _Le conte perdu de Mercure: Tuor et Idril élevés au rang d'astres._ URL https://www.calameo.com/books/007349338dbbca41068c4
-
-Willis Didier, ed. _A bibliography of Tolkien studies in French & English,_ Le Dragon de Brume. Permanent Online Edition. URL https://www.calameo.com/books/007349338b4c9c76f518f
-
-Eric Evans, _Domain-Driven Design Reference._ URL https://github.com/ul/ddd-reference/blob/main/ddd-reference.pdf
