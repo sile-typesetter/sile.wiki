@@ -45,6 +45,8 @@ Willis Didier, ed. _A bibliography of Tolkien studies in French & English,_ Le D
 
 Eric Evans, _Domain-Driven Design Reference._ URL https://github.com/ul/ddd-reference/blob/main/ddd-reference.pdf
 
+David Chisnall, _CHERIoT Programmers’ Guide._ URL https://cheriot.org/book/cheriot-programmers-guide.pdf (Work-in-Progress online version towards the next print edition of the corresponding reference book).
+
 ### Technical manuals
 
 Willis Didier, _The _re·sil·ient_ collection of classes & packages for SILE: User Guide._ URL https://www.calameo.com/books/0073493380301d2d84340
