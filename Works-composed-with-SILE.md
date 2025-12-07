@@ -7,7 +7,7 @@ If you are aware of any books composed with SILE, we encourage you to contribute
 
 ## Published Works
 
-_This section features books that have been officially registered with identifiers such as ISBNs or DOIs. If you contribute to this section, please ensure the appropriate identifier is given. Sort by publishers and ascending dates. Of course, is the book has an authorized online edition, feel free to include the URL_
+_This section features books that have been officially registered with identifiers such as ISBNs or DOIs. If you contribute to this section, please ensure the appropriate identifier is given. Sort by publishers and ascending dates. Of course, is the book has an authorized online edition, feel free to include the URL._
 
 ### [Le Dragon de Brume](https://sites.google.com/site/dragonbrumeux)
 
