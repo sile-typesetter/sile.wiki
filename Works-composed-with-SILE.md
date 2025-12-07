@@ -41,7 +41,7 @@ _This section showcases documents intended for online publications (not formally
 
 ### Online publications
 
-Willis Didier, ed. _A bibliography of Tolkien studies in French & English,_ Le Dragon de Brume. Permanent Online Edition. URL https://sites.google.com/site/dragonbrumeux/bibliography (PDF booklet and online edition both made using SILE).
+Willis Didier and Damien Bador, eds. _A bibliography of Tolkien studies in French & English,_ Le Dragon de Brume. Permanent Online Edition. URL https://sites.google.com/site/dragonbrumeux/bibliography (PDF booklet and online edition both made using SILE).
 
 Eric Evans, _Domain-Driven Design Reference._ URL https://github.com/ul/ddd-reference/blob/main/ddd-reference.pdf
 
