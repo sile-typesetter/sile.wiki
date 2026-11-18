@@ -53,7 +53,7 @@ Willis Didier, _The _re·sil·ient_ collection of classes & packages for SILE: U
 
 Willis Didier, _Markdown and Djot to PDF with SILE: Ultimate Guide & Showcase Document._ URL https://www.calameo.com/books/007349338f6a46a6b6fb5
 
-Willis Didier, _SILE and the Hydra of Maths. Showcase & Critical Assessment 2024,_ Omikhleia, 2024. URL https://drive.google.com/file/d/1kGHIHUU9dsAsMBrGYotPUO0XyDLwD-CF
+Willis Didier, _SILE and the Hydra of Maths. Showcase & Critical Assessment 2026,_ 2nd ed. Omikhleia, 2026. URL https://drive.google.com/file/d/1kGHIHUU9dsAsMBrGYotPUO0XyDLwD-CF
 
 ### Demonstrations & Showcases
 
