@@ -15,7 +15,9 @@ _Contes et légendes d’Almaq,_ Le Dragon de Brume, 2022. ISBN 978-2-9539896-6-
 
 _On some stars, flowers & places in Middle-earth,_ Le Dragon de Brume, 2023. ISBN 978-2-9539896-7-0. URL https://www.calameo.com/books/0073493386f57e16afa49
 
-Turlin, Jean-Rodolphe & Willis, Didier. _On cartography, maps & locations in Middle-earth,_ Le Dragon de Brume, 2024. ISBN 978-2-9539896-8-1. URL https://www.calameo.com/books/007349338184cd1d182ae
+Turlin, Jean-Rodolphe & Willis, Didier. _On cartography, maps & locations in Middle-earth,_ Le Dragon de Brume, [2024] 2026. ISBN 978-2-9539896-8-1. URL https://www.calameo.com/books/007349338184cd1d182ae
+
+Cook, Simon J. _La mythologie perdue de J. R. R. Tolkien,_ Le Dragon de Brume, 2026. ISBN 978-2-9539896-9-4. URL https://www.calameo.com/books/007349338a04ab87229ee
 
 ### [Via Christus Yayınları](https://yayinlar.viachristus.com)
 
